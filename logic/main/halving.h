@@ -13,13 +13,12 @@ static inline unsigned remaining_blocks(const char *s,time_t date,time_t now){
 }
 static inline int halving_words(unsigned b,uint8_t ids[16]){
     if(!b||b>210000)return 0;
-    if(b==1){ids[0]=ONE_REMAINS;return 1;}
     int n=0;
+    ids[n++]=BLOCKS_INTRO;
     if(b>=1000){
-        n+=group_words(b/1000,ids);
+        n+=group_words(b/1000,ids+n);
         ids[n++]=BTC_THOUSAND;
     }
     n+=group_words(b%1000,ids+n);
-    ids[n++]=BLOCKS_REMAIN;
     return n;
 }

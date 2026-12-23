@@ -10,9 +10,9 @@ A bedside clock you can read across the room. Tap the time to hear the date, the
 
 A soft chime opens each announcement. The speaker reads the 24-hour time, weekday, date and day of the year in English. Turn on **BTC/USD** to add the latest dollar price and the countdown to the next Bitcoin halving.
 
-> It’s twenty hours eleven minutes on Wednesday, the twenty-third of December. It’s day three hundred and fifty-seven of the year. Bitcoin is forty-seven thousand one hundred seven dollars. Sixty-eight thousand six hundred and fifty-nine blocks remain until the next Bitcoin halving.
+> It’s twenty hours eleven minutes on Wednesday, the twenty-third of December. It’s day three hundred and fifty-seven of the year. Bitcoin price is forty-seven thousand one hundred seven dollars. Blocks remaining until the next Bitcoin halving… sixty-eight thousand six hundred and fifty-nine.
 
-The figures above are examples. The clock fetches fresh values when it speaks. The screen stays focused on the time and date.
+A short pause separates the price from the halving announcement. The block count comes last. The figures above are examples. The clock fetches fresh values when it speaks. The screen stays focused on the time and date.
 
 ## Using the clock
 

@@ -1,7 +1,7 @@
 #pragma once
 #include "quote.h"
 enum { SUNDAY_ON=BTC_CLIPS, FIRST_THE=SUNDAY_ON+7, JAN_OF=FIRST_THE+31,
-       ITS_DAY=JAN_OF+12, AND_WORD, YEAR_END, ZERO_WORD, HUNDRED_HOURS, UNIT_HOUR, UNIT_HOURS, UNIT_MINUTE, UNIT_MINUTES, BLOCKS_REMAIN, ONE_REMAINS, ONE_HUNDRED_AND, TWO_HUNDRED_AND, THREE_HUNDRED_AND, ALL_CLIPS };
+       ITS_DAY=JAN_OF+12, AND_WORD, YEAR_END, ZERO_WORD, HUNDRED_HOURS, UNIT_HOUR, UNIT_HOURS, UNIT_MINUTE, UNIT_MINUTES, BLOCKS_INTRO, RESERVED_97, ONE_HUNDRED_AND, TWO_HUNDRED_AND, THREE_HUNDRED_AND, ALL_CLIPS };
 static inline int date_words(const struct tm *t, uint8_t out[16]){
     if((unsigned)t->tm_wday>6 || (unsigned)t->tm_mon>11 ||
        t->tm_mday<1 || t->tm_mday>31 || (unsigned)t->tm_yday>365)return 0;
